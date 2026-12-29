@@ -1,0 +1,11 @@
+# Build & OS artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.tmp
+node_modules/
+
+# Build outputs (generated deterministically via `python3 scripts/build_books.py`; binaries uploaded to GitHub Releases / KDP)
+dist/
+

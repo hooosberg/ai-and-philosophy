@@ -1,0 +1,38 @@
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (Text)
+& MIT License (Build Scripts)
+
+Copyright (c) 2026 Hooosberg (湖森堡 · https://hooosberg.com)
+
+1. BOOK MANUSCRIPT & CURATION RIGHTS (OFFICIAL PUBLISHER VERIFICATION)
+The literary manuscripts, essays, translations, and structural curation of:
+- English Edition: "AI & Philosophy: Sixteen Classical Razors for Thinking and Building with Machines"
+- Chinese Edition: 《AI与哲学：算力洪流里的十六把古典手术刀》
+- Japanese Edition: 『AIと哲学：無限計算時代を生き抜く16の古典的「思考の刃」』
+(Series: The Open-Source Green Book)
+are authored and copyright-held solely by Hooosberg (https://hooosberg.com | https://github.com/hooosberg).
+
+- Free Open-Access Reading: Readers are welcome to read the full-text online web
+  editions freely at https://github.com/hooosberg/ai-and-philosophy or
+  https://hooosberg.com, and to share unedited excerpts with clear attribution
+  for non-commercial purposes.
+- Official Bookstore Exclusivity: Commercial redistribution, paid reselling, or
+  unauthorized uploading to third-party bookstores is strictly prohibited.
+  Official Kindle eBook and Paperback Print-on-Demand (POD) editions are
+  published non-exclusively and directly by the copyright holder, Hooosberg, via
+  Amazon Kindle Direct Publishing (Amazon.com & Amazon.co.jp).
+
+2. MUSEUM ARTWORK PLATES
+All 48 historical fine-art plates reproduced in this work are verified Public
+Domain masterworks (PD-Old-100 / PD-Art, created by artists deceased for over a
+century) and Open-Access museum collection images, each credited directly to its
+respective holding institution in the chapter captions and the back-matter Index
+of Museum Plates.
+
+3. BUILD ENGINE (MIT LICENSE)
+All Python build scripts under `scripts/` are licensed under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the software scripts to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, subject to the above copyright
+notice.
