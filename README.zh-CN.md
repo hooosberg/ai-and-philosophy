@@ -25,8 +25,8 @@
 | 版本 | 语种 | 获取与购买方式 | 版本说明 |
 | :--- | :--- | :--- | :--- |
 | **中文典藏绿皮书（全本开源）** | `简体中文` | [**GitHub Releases (`v1.0.0`) 免费下载 EPUB 3 与典藏插图版 PDF**](https://github.com/hooosberg/ai-and-philosophy/releases/tag/v1.0.0) · 全 16 章 Markdown 原稿见 [`manuscript/zh/`](./manuscript/zh/) | **v1.0 全本免费开源**（自序 + 4 卷 16 章全文 + 48 幅博物馆真迹 + 馆藏名画总目） |
-| **英文正式出版版** | `English` | [**Amazon.com**](https://www.amazon.com/s?k=%22AI+%26+Philosophy%22+Hooosberg) 官方 Kindle 电子书与 5.5"×8.5" 彩印平装纸质书（`ISBN 979-8-15848-906-8`）· 仓内附 [自序](./manuscript/en/00_preface.md) 与 [第一章试读](./manuscript/en/ch01.md) | **1st Edition**（全 16 章英文随笔出版定稿 · 48 幅彩印馆藏名画） |
-| **日文教养新书出版版** | `日本語` | [**Amazon.co.jp**](https://www.amazon.co.jp/s?k=%22AI%E3%81%A8%E5%93%B2%E5%AD%A6%22+Hooosberg) 官方 Kindle 电子书与 5.5"×8.5" 彩印平装纸质书（`ISBN 979-8-15849-357-7`）· 仓内附 [序文](./manuscript/ja/00_preface.md) 与 [第一章试读](./manuscript/ja/ch01.md) | **第1版**（全 16 章日文教养新书定稿 · 収録名画総目録付） |
+| **英文正式出版版** | `English` | **Amazon.com** 官方 [**Kindle 电子书**](https://www.amazon.com/dp/B0HYKKMLDF)（`ASIN B0HYKKMLDF`）与 [**5.5"×8.5" 彩印平装纸质书**](https://www.amazon.com/dp/B0HYKVBL2X)（`ASIN B0HYKVBL2X`，`ISBN 979-8-15848-906-8`）· 仓内附 [自序](./manuscript/en/00_preface.md) 与 [第一章试读](./manuscript/en/ch01.md) | **1st Edition · 已上架**（全 16 章英文随笔出版定稿 · 48 幅彩印馆藏名画） |
+| **日文教养新书出版版** | `日本語` | **Amazon.co.jp** 官方 [**Kindle 电子书**](https://www.amazon.co.jp/dp/B0HYKP4QG6)（`ASIN B0HYKP4QG6`）与 [**5.5"×8.5" 彩印平装纸质书**](https://www.amazon.co.jp/dp/B0HYKR4R7G)（`ASIN B0HYKR4R7G`，`ISBN 979-8-15849-357-7`）· 仓内附 [序文](./manuscript/ja/00_preface.md) 与 [第一章试读](./manuscript/ja/ch01.md) | **第1版 · 已上架**（全 16 章日文教养新书定稿 · 収録名画総目録付） |
 
 > **版权与官方出版声明**：`Copyright © 2026 湖森堡 / Hooosberg (https://hooosberg.com | https://github.com/hooosberg)`。本仓库为《AI与哲学》唯一官方开源主仓（仅提供简体中文版完整原稿及 EPUB/PDF 免费下载，供个人阅读与非商业分享）；Amazon.com（`ISBN 979-8-15848-906-8`）与 Amazon.co.jp（`ISBN 979-8-15849-357-7`）发行之英文、日文完整版 Kindle 电子书与按需印刷彩印平装书均由著作权人本人直接出版。
 

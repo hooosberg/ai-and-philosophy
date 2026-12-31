@@ -24,8 +24,8 @@ AIに関する解説書の多くは、新しいベンチマークやプロンプ
 
 | エディション | 言語 | 入手・購入方法 | ステータス |
 | :--- | :--- | :--- | :--- |
-| **日本語公式出版版** | `日本語 (ja)` | [**Amazon.co.jp**](https://www.amazon.co.jp/s?k=%22AI%E3%81%A8%E5%93%B2%E5%AD%A6%22+Hooosberg) 公式 **Kindle 電子書籍版**・**カラー印刷ペーパーバック版**（`ISBN 979-8-15849-357-7`）· 無料試読サンプル：[**序文**](./manuscript/ja/00_preface.md) & [**第一章**](./manuscript/ja/ch01.md) | **第1版**（全4巻16章 · 名画48点 · 収録名画総目録付） |
-| **英語公式出版版** | `English (en)` | [**Amazon.com**](https://www.amazon.com/s?k=%22AI+%26+Philosophy%22+Hooosberg) Official **Kindle & Color Paperback** (`ISBN 979-8-15848-906-8`) · Free Sample: [**Preface**](./manuscript/en/00_preface.md) & [**Chapter 1**](./manuscript/en/ch01.md) | **1st Edition**（全4巻16章 · 収録名画総目録付） |
+| **日本語公式出版版** | `日本語 (ja)` | **Amazon.co.jp** 公式 [**Kindle 電子書籍版**](https://www.amazon.co.jp/dp/B0HYKP4QG6)（`ASIN B0HYKP4QG6`）・[**カラー印刷ペーパーバック版**](https://www.amazon.co.jp/dp/B0HYKR4R7G)（`ASIN B0HYKR4R7G`、`ISBN 979-8-15849-357-7`）· 無料試読サンプル：[**序文**](./manuscript/ja/00_preface.md) & [**第一章**](./manuscript/ja/ch01.md) | **第1版 · 発売中**（全4巻16章 · 名画48点 · 収録名画総目録付） |
+| **英語公式出版版** | `English (en)` | **Amazon.com** Official [**Kindle eBook**](https://www.amazon.com/dp/B0HYKKMLDF) (`ASIN B0HYKKMLDF`) & [**Color Paperback**](https://www.amazon.com/dp/B0HYKVBL2X) (`ASIN B0HYKVBL2X`, `ISBN 979-8-15848-906-8`) · Free Sample: [**Preface**](./manuscript/en/00_preface.md) & [**Chapter 1**](./manuscript/en/ch01.md) | **1st Edition · Live**（全4巻16章 · 収録名画総目録付） |
 | **中国語オープンソース版** | `简体中文 (zh-CN)` | **100% 無料公開**：[`manuscript/zh/`](./manuscript/zh/) 全16章原稿 + [EPUB 3 & 挿絵入り PDF (`v1.0.0` Releases)](https://github.com/hooosberg/ai-and-philosophy/releases/tag/v1.0.0) | **v1.0 全本無料公開** |
 
 > **著作権および公式出版に関する表示**：`Copyright © 2026 Hooosberg (https://hooosberg.com | https://github.com/hooosberg)`. 本リポジトリ（`github.com/hooosberg/ai-and-philosophy`）は著者本人による公式リポジトリであり、中国語オープンソース版全文、組版パイプライン、48点の名画出典目録、および日本語・英語版の公式試読サンプル（序文・第一章）を公開しています。Amazon.co.jp（`ISBN 979-8-15849-357-7`）および Amazon.com（`ISBN 979-8-15848-906-8`）で頒布される日本語・英語完全版（Kindle 版・ペーパーバック版）は著作権者 Hooosberg 本人により直接出版されています。
